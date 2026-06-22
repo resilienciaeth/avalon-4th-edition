@@ -15,9 +15,9 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
-  title: "Avalon — The Second Letter",
+  title: "Avalon — The Fourth Letter",
   description:
-    "Find all the information regarding the second Avalon drop. Exclusive to members.",
+    "Find all the information regarding the fourth Avalon drop. Exclusive to members.",
   icons: {
     icon: "/assets/avalon.png",
   },

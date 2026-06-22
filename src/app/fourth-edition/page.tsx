@@ -26,7 +26,7 @@ function useReveal<T extends HTMLElement>() {
   return { ref, visible };
 }
 
-export default function SecondEditionPage() {
+export default function FourthEditionPage() {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [playing, setPlaying] = useState(false);
 
@@ -57,7 +57,7 @@ export default function SecondEditionPage() {
         </Link>
 
         <h1 className="font-serif text-5xl font-light tracking-wide text-foreground md:text-7xl">
-          The Second Edition
+          The Fourth Edition
         </h1>
       </div>
 
@@ -73,7 +73,7 @@ export default function SecondEditionPage() {
             controls={playing}
             playsInline
             preload="none"
-            poster="/assets/artwork.webp"
+            poster="/assets/artwork.jpg"
             src="/assets/video1.mp4"
             onEnded={() => setPlaying(false)}
           />
@@ -108,19 +108,19 @@ export default function SecondEditionPage() {
           }`}
       >
         <h2 className="mb-10 text-center font-serif text-2xl font-light tracking-wide text-foreground/80 md:text-3xl">
-          Here are the details for the second edition of the Avalon Letters:
+          Here are the details for the fourth edition of the Avalon Letters:
         </h2>
 
         <div className="space-y-5">
           {[
-            { label: "Total Editions", value: "1,000" },
-            { label: "Letter sent on", value: "April 5th" },
+            { label: "Total Editions", value: "10,000" },
+            { label: "Letter sent on", value: "June 5th" },
             {
               label: "Mirror featured",
-              value: "Letters to the Subconscious",
+              value: "The Noxious Orchard of Vice",
             },
-            { label: "Total Countries", value: "33" },
-            { label: "Next Letter", value: "May 5th" },
+            { label: "Total Countries", value: "42" },
+            { label: "Next Letter", value: "July 5th" },
           ].map((item, i) => (
             <div
               key={item.label}

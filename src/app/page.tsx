@@ -126,7 +126,7 @@ export default function Home() {
         >
           <h1 className="font-serif text-5xl font-light tracking-wide text-foreground md:text-7xl lg:text-8xl">
             Avalon<span className="text-accent">:</span>
-            <br className="md:hidden" /> The Second Letter
+            <br className="md:hidden" /> The Fourth Letter
           </h1>
         </div>
       </section>
@@ -150,19 +150,19 @@ export default function Home() {
             visible={cards.visible}
           />
           <Card
-            imageSrc="/assets/artwork.webp"
+            imageSrc="/assets/artwork.jpg"
             title="Acquire the Mirror"
             subtitle="Claim your reflection"
-            href="https://mirrorsbyviulet.com/products/the-girl-who-burned?utm_source=2ndletterlanding&utm_campaign=avalon_second&utm_medium=avalonlandingpage"
+            href="https://mirrorsbyviulet.com/products/the-noxious-orchard-of-vice-mirror?utm_source=4thletterlanding&utm_campaign=avalon_fourth&utm_medium=avalonlandingpage"
             external
             delay="animate-delay-2"
             visible={cards.visible}
           />
           <Card
-            imageSrc="/assets/letter.png"
-            title="The Second Edition Details"
+            imageSrc="/assets/letter.jpg"
+            title="The Fourth Edition Details"
             subtitle="Everything you need to know"
-            href="/second-edition"
+            href="/fourth-edition"
             delay="animate-delay-3"
             visible={cards.visible}
           />
@@ -181,7 +181,7 @@ function ParagraphReveal() {
       className={`font-serif text-lg leading-relaxed tracking-wide text-foreground/70 md:text-xl ${visible ? "animate-fade-in-up" : "opacity-0"
         }`}
     >
-      Here you can find all the information regarding the second Avalon drop.
+      Here you can find all the information regarding the fourth Avalon drop.
       <br />
       <span className="text-accent/90">Exclusive to members.</span>
     </p>
